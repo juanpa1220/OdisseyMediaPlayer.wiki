@@ -1,0 +1,5 @@
+TECMediaFile es una simulación de un sistema de archivos compuesta por tres componentes, mencionados en la [página principal](https://github.com/juanpa1220/OdisseyMdiaPlayer/wiki).
+
+Los Disk Nodes son los encargados de guardar los archivos de video que son mandados a través del servidor el cual está implementado por medio de sockets. En estos discos se guardan datos del cliente en forma de bytes. Cada uno de los discos pertenecen a un _RAID 5_ que es ejecutado desde el otro componente llamado ControllerNode.
+El ControllerNode es donde se encuentra el servidor que es el encargado de recibir y enviar mensajes al cliente desde donde se obtienen los datos a guardar en los discos respectivos. 
+Por otro lado, la aplicación Odisey MediaFile posee una interfaz agradable con el usuario que le permite subir un video, reproducirlo, avanzar en el mismo y retrocederlo, además de poder eliminar o buscar un video en la aplicación. 
