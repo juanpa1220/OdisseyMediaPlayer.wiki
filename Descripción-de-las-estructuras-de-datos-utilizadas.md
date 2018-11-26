@@ -6,4 +6,6 @@ Los Disk Nodes con clientes que están siendo controlados por un servidor llamad
 #### Controller Nodes
 El Controller Nodes es el corazón de está aplicación puesto que es a él a el que le llegan todas las peticiones desde el Odissey MediaFile que será mencionado más adelante en esta sección, y es también el que le envía y solicita datos a los Disk Nodes. La función más importante del Controller Node podría ser hacer la distribución de datos para el raid 5, los cálculos de paridad y recuperación de datos en caso de un disk node falle.
 Además, el Controller node reproduce en streaming los videos guardados y modifica la metadata de los videos según lo ingresado en la interfaz del Odisey MediaFile.
+
 #### Odisey MediaFile
+Odisey MediaFile es una interfaz la cual tiene un papel de cliente con respecto al Controller Node que es el servidor. Esta interfaz se encargar de cargar videos y enviarlos al servidor para que sean guardados, los reproduce y muestra la metadata para ser modificada, tiene los controles principales de un reproductor de video y recibe los videos desde el Controller Node por medio en sockets en streaming.   
